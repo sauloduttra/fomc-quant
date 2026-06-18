@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+# vendor screenshots / raw central-bank PDFs are kept local, never committed
+*.png
+*.jpg
+*.webp
+*.pdf

@@ -1,0 +1,4 @@
+# The whole library (fomc.data, fomc.dotplot, fomc.metrics, fomc.statement,
+# fomc.report, fomc.content) has ZERO runtime dependencies — pure Python
+# standard library. The only thing below is the test runner.
+pytest>=7.0          # tests only
